@@ -1,1 +1,3 @@
 # Welcome to the js-tools wiki!
+
+This documentation will be updated soon...
